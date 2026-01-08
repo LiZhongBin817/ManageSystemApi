@@ -1,0 +1,19 @@
+package com.manage.common.utils;
+
+import java.util.UUID;
+
+/**
+ * @author lizb
+ * ID工具封装
+ */
+public class IdUtil {
+
+    public static String fastSimpleUuid() {
+        return UUID.randomUUID().toString().replace("-", "");
+    }
+
+    public static String fastSimpleUuidUpperCase() {
+        return fastSimpleUuid().toUpperCase();
+    }
+
+}

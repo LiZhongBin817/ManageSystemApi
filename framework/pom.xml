@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.manage</groupId>
+        <artifactId>manage</artifactId>
+        <version>1.0</version>
+    </parent>
+
+    <modelVersion>4.0.0</modelVersion>
+    <artifactId>framework</artifactId>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.manage</groupId>
+            <artifactId>persistence</artifactId>
+            <version>1.0</version>
+        </dependency>
+        <!-- 删掉所有旧的SpringDoc依赖，只保留这一个 -->
+        <dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>2.7.0</version> <!-- 唯一适配Spring Boot 4.0.0的版本 -->
+        </dependency>
+
+    </dependencies>
+
+</project>
