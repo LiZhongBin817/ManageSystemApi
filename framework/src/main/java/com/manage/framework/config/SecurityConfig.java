@@ -50,13 +50,13 @@ public class SecurityConfig {
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/upload/**").permitAll()
                         .requestMatchers("/captcha/**").permitAll()
-                        .requestMatchers("/api/auth/login").permitAll()
+                        .requestMatchers("/auth/login").permitAll()
                         .requestMatchers("/swagger-ui.html", "/swagger-resources/**",
-                                "/v3/api-docs/**", "/webjars/**",
+                                "/v3-docs/**", "/webjars/**",
                                 "/swagger-ui/**", "/swagger-ui/index.html")
                         .permitAll() // 允许未认证用户访问Swagger相关接口
                         .anyRequest().authenticated())
-                .logout(logout -> logout.logoutUrl("/api/auth/logout").logoutSuccessHandler(logoutHandler))
+                .logout(logout -> logout.logoutUrl("/auth/logout").logoutSuccessHandler(logoutHandler))
                 .exceptionHandling(exception -> exception.authenticationEntryPoint(unAuthHandler))
                 .addFilterBefore(jwtRequestFilter, UsernamePasswordAuthenticationFilter.class)
                 .addFilterBefore(corsFilter(), JwtRequestFilter.class)

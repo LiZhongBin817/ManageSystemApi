@@ -23,7 +23,7 @@ import org.springframework.web.bind.annotation.*;
  * 登录日志接口
  */
 @RestController
-@RequestMapping("/api/loginlog")
+@RequestMapping("/loginlog")
 @Validated
 @Tag(name = "登录日志接口", description = "用于管理登录日志")
 public class SysLoginLogController extends BaseController {

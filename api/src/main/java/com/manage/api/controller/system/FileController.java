@@ -17,7 +17,7 @@ import org.springframework.web.bind.annotation.*;
  * 文件接口
  */
 @RestController
-@RequestMapping("/api/file")
+@RequestMapping("/file")
 @Tag(name = "文件接口", description = "用于上传、下载文件")
 public class FileController {
 

@@ -32,7 +32,7 @@ import java.util.stream.Collectors;
  * 角色接口
  */
 @RestController
-@RequestMapping("/api/role")
+@RequestMapping("/role")
 @Validated
 @Tag(name = "角色接口", description = "用于管理角色")
 public class SysRoleController extends BaseController {

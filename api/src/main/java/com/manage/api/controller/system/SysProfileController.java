@@ -22,7 +22,7 @@ import org.springframework.web.bind.annotation.*;
  * 个人中心接口
  */
 @RestController
-@RequestMapping("/api/profile")
+@RequestMapping("/profile")
 @Validated
 @Tag(name = "个人中心接口", description = "用于管理个人中心")
 public class SysProfileController extends BaseController {

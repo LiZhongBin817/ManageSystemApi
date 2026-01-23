@@ -28,7 +28,7 @@ import java.util.List;
  * 公告接口
  */
 @RestController
-@RequestMapping("/api/announcement")
+@RequestMapping("/announcement")
 @Tag(name = "公告接口", description = "用于管理公告")
 public class SysAnnouncementController extends BaseController {
     @Autowired

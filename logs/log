@@ -44,7 +44,7 @@ java.lang.RuntimeException: Spring上下文未初始化
 01-08 09:40:47.315 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
 01-08 09:40:47.317 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
 01-08 09:41:02.872 [http-nio-8080-exec-1] ERROR c.f.handler.GlobalExceptionHandler - 请求地址:'/swagger-ui', 错误信息:No static resource swagger-ui for request '/swagger-ui'.
-01-08 09:41:12.208 [http-nio-8080-exec-5] ERROR c.f.handler.GlobalExceptionHandler - 请求地址:'/v3/api-docs', 错误信息:Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)'
+01-08 09:41:12.208 [http-nio-8080-exec-5] ERROR c.f.handler.GlobalExceptionHandler - 请求地址:'/v3-docs', 错误信息:Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)'
 01-08 09:50:38.842 [main] INFO  com.manage.RanRanApplication - Starting RanRanApplication using Java 21.0.9 with PID 51232 (D:\学习项目\admin_manage_api\api\target\classes started by 李忠斌 in D:\学习项目\admin_manage_api)
 01-08 09:50:38.845 [main] INFO  com.manage.RanRanApplication - The following 1 profile is active: "dev"
 01-08 09:50:39.874 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
@@ -90,7 +90,7 @@ java.lang.RuntimeException: Spring上下文未初始化
 01-08 09:50:50.099 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
 01-08 09:50:50.100 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
 01-08 09:50:50.102 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
-01-08 09:51:05.022 [http-nio-8080-exec-4] ERROR c.f.handler.GlobalExceptionHandler - 请求地址:'/v3/api-docs/%E8%AE%A4%E8%AF%81%E6%8E%A5%E5%8F%A3', 错误信息:Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)'
+01-08 09:51:05.022 [http-nio-8080-exec-4] ERROR c.f.handler.GlobalExceptionHandler - 请求地址:'/v3-docs/%E8%AE%A4%E8%AF%81%E6%8E%A5%E5%8F%A3', 错误信息:Handler dispatch failed: java.lang.NoSuchMethodError: 'void org.springframework.web.method.ControllerAdviceBean.<init>(java.lang.Object)'
 01-08 09:58:49.385 [main] INFO  com.manage.RanRanApplication - Starting RanRanApplication using Java 21.0.9 with PID 49296 (D:\学习项目\admin_manage_api\api\target\classes started by 李忠斌 in D:\学习项目\admin_manage_api)
 01-08 09:58:49.391 [main] INFO  com.manage.RanRanApplication - The following 1 profile is active: "dev"
 01-08 09:58:50.281 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
@@ -1663,3 +1663,41 @@ Caused by: java.lang.IllegalStateException: Illegal access: this web application
 01-08 11:15:26.683 [restartedMain] INFO  com.manage.ManageApplication - Started ManageApplication in 1.543 seconds (process running for 174.161)
 01-08 11:15:26.689 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
 01-08 11:15:26.690 [restartedMain] INFO  com.manage.ManageApplication - ===== RanRanApplication 启动成功 =====
+01-23 16:25:32.600 [restartedMain] INFO  com.manage.ManageApplication - Starting ManageApplication using Java 21.0.9 with PID 11172 (D:\学习项目\ManageSystemApi\api\target\classes started by 李忠斌 in D:\学习项目\ManageSystemApi)
+01-23 16:25:32.607 [restartedMain] INFO  com.manage.ManageApplication - The following 1 profile is active: "dev"
+01-23 16:25:32.771 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+01-23 16:25:32.772 [restartedMain] INFO  o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+01-23 16:25:33.540 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+01-23 16:25:35.373 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+01-23 16:25:35.378 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+01-23 16:25:35.457 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 44 ms. Found 0 Redis repository interfaces.
+01-23 16:25:37.357 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+01-23 16:25:37.389 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+01-23 16:25:37.394 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+01-23 16:25:37.396 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.14]
+01-23 16:25:37.523 [restartedMain] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 4750 ms
+01-23 16:25:40.531 [restartedMain] INFO  c.m.framework.config.SpringDocConfig - ===== SpringDocConfig 配置类已加载 =====
+01-23 16:25:40.871 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name mysqlUserDetailsService
+01-23 16:25:41.673 [restartedMain] INFO  c.b.m.e.s.MybatisPlusApplicationContextAware - Register ApplicationContext instances org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext@5a7c7b46
+01-23 16:25:42.652 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+01-23 16:25:42.793 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+01-23 16:25:42.854 [restartedMain] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+01-23 16:25:42.999 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+01-23 16:25:43.450 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3dda233
+01-23 16:25:43.457 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+01-23 16:25:43.540 [RMI TCP Connection(2)-127.0.0.1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+01-23 16:25:43.541 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+01-23 16:25:43.546 [RMI TCP Connection(2)-127.0.0.1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+01-23 16:25:43.559 [restartedMain] INFO  com.manage.ManageApplication - Started ManageApplication in 12.009 seconds (process running for 13.371)
+01-23 16:25:43.583 [restartedMain] INFO  com.manage.ManageApplication - ===== ManageApplication 启动成功 =====
+01-23 16:26:53.523 [http-nio-8080-exec-7] INFO  o.s.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 1584 ms
+01-23 16:30:00.008 [scheduling-1] INFO  c.m.persistence.task.SysHealthTask - 执行健康检查任务：2026-01-23 16:30:00
+01-23 16:35:00.009 [scheduling-1] INFO  c.m.persistence.task.SysHealthTask - 执行健康检查任务：2026-01-23 16:35:00
+01-23 16:40:00.016 [scheduling-1] INFO  c.m.persistence.task.SysHealthTask - 执行健康检查任务：2026-01-23 16:40:00
+01-23 16:45:00.007 [scheduling-1] INFO  c.m.persistence.task.SysHealthTask - 执行健康检查任务：2026-01-23 16:45:00
+01-23 16:50:00.002 [scheduling-1] INFO  c.m.persistence.task.SysHealthTask - 执行健康检查任务：2026-01-23 16:50:00
+01-23 16:54:20.107 [http-nio-8080-exec-25] ERROR c.m.f.handler.GlobalExceptionHandler - 请求地址:'/auth/login', 错误信息:JSON parse error: Unrecognized token 'admin': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+01-23 16:54:20.108 [http-nio-8080-exec-25] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unrecognized token 'admin': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+01-23 16:54:45.217 [http-nio-8080-exec-26] ERROR c.m.f.handler.GlobalExceptionHandler - 请求地址:'/auth/login', 错误信息:JSON parse error: Unrecognized token 'admin': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')
+01-23 16:54:45.220 [http-nio-8080-exec-26] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unrecognized token 'admin': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')]
+01-23 16:55:00.010 [scheduling-1] INFO  c.m.persistence.task.SysHealthTask - 执行健康检查任务：2026-01-23 16:55:00

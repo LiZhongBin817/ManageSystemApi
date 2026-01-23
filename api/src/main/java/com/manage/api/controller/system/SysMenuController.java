@@ -21,7 +21,7 @@ import java.util.List;
  * 菜单接口
  */
 @RestController
-@RequestMapping("/api/menu")
+@RequestMapping("/menu")
 @Validated
 @Tag(name = "菜单接口", description = "用于管理菜单")
 public class SysMenuController {

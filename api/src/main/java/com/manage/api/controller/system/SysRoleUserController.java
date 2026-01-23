@@ -30,7 +30,7 @@ import java.util.List;
  * 角色用户绑定相关接口
  */
 @RestController
-@RequestMapping("/api/roleUser")
+@RequestMapping("/roleUser")
 @Validated
 @Tag(name = "角色用户接口", description = "用于管理角色用户")
 public class SysRoleUserController extends BaseController {

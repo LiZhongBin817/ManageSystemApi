@@ -28,7 +28,7 @@ import java.util.Map;
  *         认证接口
  */
 @RestController
-@RequestMapping("/api/auth")
+@RequestMapping("/auth")
 @Tag(name = "认证接口", description = "用于登录、登出、获取用户信息")
 public class AuthController extends BaseController {
     @Autowired

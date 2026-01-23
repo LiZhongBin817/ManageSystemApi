@@ -27,7 +27,7 @@ import org.springframework.web.bind.annotation.*;
  * 定时任务接口
  */
 @RestController
-@RequestMapping("/api/task")
+@RequestMapping("/task")
 @Tag(name = "定时任务接口", description = "用于管理定时任务")
 public class SysTaskController extends BaseController {
     @Autowired

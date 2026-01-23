@@ -27,7 +27,7 @@ import org.springframework.web.bind.annotation.*;
  * 系统用户接口
  */
 @RestController
-@RequestMapping("/api/user")
+@RequestMapping("/user")
 @Validated
 @Tag(name = "用户接口", description = "用于管理用户")
 public class SysUserController extends BaseController {
